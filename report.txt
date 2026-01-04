@@ -1,0 +1,12 @@
+# E-commerce Sales Analysis Report
+
+## Objective
+Analyze sales data to identify trends and top-performing categories.
+
+## Key Findings
+- Electronics generated the highest revenue.
+- Sales increased steadily from January to May.
+- Books had consistent but lower revenue.
+
+## Conclusion
+The business should focus on high-performing categories while exploring growth opportunities.
